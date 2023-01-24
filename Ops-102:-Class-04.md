@@ -15,3 +15,5 @@
 ## 4. How do I install software from the command line?
 ### - You can install software from the command line by useing apt-get
 ### - `apt-get install ${packagename}`
+
+## Things I want to know more about
