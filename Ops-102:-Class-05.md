@@ -19,5 +19,6 @@
 - ### starting with a ~ (tilde) means "start from my home directory" 
 - ### starting with a `/` means "start at root directory"
 ## 4.Explain what Linux is, using anything except English.
+### Linux est une famille de systèmes d'exploitation gratuits et open source basés sur le noyau Linux. Les systèmes d'exploitation basés sur Linux sont appelés distributions ou distributions Linux. Les exemples incluent Debian, Ubuntu, Fedora, CentOS, Gentoo, Arch Linux et bien d'autres.
 
 ## Things I want to know more about
