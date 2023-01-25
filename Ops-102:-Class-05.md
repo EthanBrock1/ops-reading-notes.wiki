@@ -14,7 +14,7 @@
 - Rename/Move files - `mv`
 
 ## 3.What are relative and absolute paths? What is special about starting with a ~ (tilde) or a ‘/’ character in the path?
-- #### #  Relative Path - the place you end up depends on the current working directory 
+- ### Relative Path - the place you end up depends on the current working directory 
 - ### Absolute path - no matter the working directory the commands have the same effects
 - ### starting with a ~ (tilde) means "start from my home directory" 
 - ### starting with a `/` means "start at root directory"
