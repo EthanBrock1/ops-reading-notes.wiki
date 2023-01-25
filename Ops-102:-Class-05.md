@@ -7,7 +7,7 @@
 - ### terminal: text based input/output environment that allows you to enter commands to the computer
 - ### cli: Text based UI used to run programs, manage files and interact with the computer
 - ### command prompt: The input field in a text based UI for an OS or program
-### These are still used today because they perform almost the same tasks as GUI but much faster, tasks can be automated with shell scripts, and tasks can be done remotely.
+- ### These are still used today because they perform almost the same tasks as GUI but much faster, tasks can be automated with shell scripts, and tasks can be done remotely.
 ## 2.What are the commands to change directories, list the file’s contents and rename/move files?
 - Change Directories - `cd`
 - List file contents - `ls`
