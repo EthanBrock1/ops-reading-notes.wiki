@@ -19,3 +19,5 @@
 - ### starting with a ~ (tilde) means "start from my home directory" 
 - ### starting with a `/` means "start at root directory"
 ## 4.Explain what Linux is, using anything except English.
+
+## Things I want to know more about
