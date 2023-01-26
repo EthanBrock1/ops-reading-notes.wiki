@@ -1,6 +1,6 @@
 # *Ops 102 Reading 08*
 
-##
+## This article is relevant to us and what we are doing because it tells you how to burn, extract, create and mount ISO Files. All of this is important information for the module.
 
 ## 1. What is an ISO File?
 - An ISO File is a perfect representation of an entire CD, DVD, or BD.
