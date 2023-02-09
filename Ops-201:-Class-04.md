@@ -2,7 +2,7 @@
 
 ## How to Troubleshoot – CompTIA A+ 220-902 – 5.5
 
-- This subject is relevant because yesterday with did help desk tickets and you have to troubleshoot issues either in a help desk capacity or even on your own computer.
+- This subject is relevant because yesterday we did help desk tickets and you have to troubleshoot issues either in a help desk capacity or even on your own computer.
 
 ### Troubleshooting to me is very familiar to my experience as a mechanic. A mechanics job is to troubleshoot issues with your vehicle to find the problem/problems and use that information to fix the vehicle, the same way a help desk worker would do for a computer.
 
