@@ -12,3 +12,5 @@ This article is relevant to what we are doing because it talks about what an SMB
 - Becomes an issue when the service listening to the port is misconfigured, unpatched, vulnerable to exploits, or has poor network security rules.
 
 - Most dangerous ports are wormable ports.
+
+## Things I want to know more about.
