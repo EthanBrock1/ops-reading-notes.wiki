@@ -12,7 +12,7 @@
 ## Who needs malware? IBM says most hackers just Powershell through boxes now, leaving little in the way of footprints.
 ## Notes -
 - 2018 just 43% of attacks IBM's X-Force analysed used any locally saved files
-- Most attacks ran only in memory by useing Powershell
-- Possible to protect Powershell from being abused by useing scripts to be digitally signed. 
+- Most attacks ran only in memory by using PowerShell
+- Possible to protect PowerShell from being abused by using scripts to be digitally signed. 
 
 ## Things I want to know more about.
