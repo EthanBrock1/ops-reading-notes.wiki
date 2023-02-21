@@ -10,7 +10,7 @@
 ## - Possible Recovery Options:
 - **Formatting drive and redownloading the OS**
 - **Power cycling the SSD**
-- **Idiling in the boot menu**
+- **Idling in the boot menu**
 - **Updating SSD firmware**
 - **Updating SSD drivers**
 ## - **Best Practices**
@@ -21,6 +21,8 @@
 
 ## **-How to Erase a Hard Drive Using DBAN**
 
-## - Simple to use.
-## - Will delete **EVERYTHING** including OS.
-## - Has to run from a bootable device seperate from the OS.
+### - Simple to use.
+### - Will delete **EVERYTHING** including OS.
+### - Has to run from a bootable device separate from the OS.
+
+## Things I want to know more about
