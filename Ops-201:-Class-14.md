@@ -9,4 +9,6 @@
 - Step 6: Recover your files if Windows is currupt
 - Step 7: Keep your PC clean
 
+### I think this is very important information because malware is a huge security risk with computers and networks. Knowing how to get rid of and/or prevent malware is greatly benifecial.
+
 ## Things I want to know more about. 
