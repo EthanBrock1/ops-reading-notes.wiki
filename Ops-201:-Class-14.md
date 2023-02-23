@@ -9,4 +9,4 @@
 - Step 6: Recover your files if Windows is currupt
 - Step 7: Keep your PC clean
 
-## Things I want to know more about.
+## Things I want to know more about. 
