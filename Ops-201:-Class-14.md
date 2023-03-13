@@ -6,9 +6,9 @@
 - Step 3: Download malware scanners
 - Step 4: Run a scan with Malwarebytes
 - Step 5: Fix your web browser
-- Step 6: Recover your files if Windows is currupt
+- Step 6: Recover your files if Windows corrupts
 - Step 7: Keep your PC clean
 
-### I think this is very important information because malware is a huge security risk with computers and networks. Knowing how to get rid of and/or prevent malware is greatly benifecial.
+### I think this is very important information because malware is a huge security risk with computers and networks. Knowing how to get rid of and/or prevent malware is greatly beneficial.
 
 ## Things I want to know more about. 
