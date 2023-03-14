@@ -5,11 +5,11 @@
     - A TCP or UDP network packet
 3. When a port scanner sends a request to connect, what are the three possible responses? Describe them.
     - **Open, Accepted** - Computer responds and asks if there is anything it can do for you.
-    - **Closed, Not Listening** - Computer responds that "This port is currently in use and unavilable at this time"
+    - **Closed, Not Listening** - Computer responds that "This port is currently in use and unavailable at this time"
     - **Filtered, Dropped, Blocked** - Computer doesn't even bother to respond
 4. What is the difference between TCP and UDP?
-    - **TCP** - Sends packets in order, complete with error checking, verification, and a 3-way handshake to confirm each packet is succeful
-    - **UDP** - connectionless protocol, programs useing UDP just send the data, if you miss it you wont get it again.
+    - **TCP** - Sends packets in order, complete with error checking, verification, and a 3-way handshake to confirm each packet is successful
+    - **UDP** - connectionless protocol, programs using UDP just send the data, if you miss it you wont get it again.
 # Common Ports
 1. List and describe the ports used for the following:
 - Telnet
@@ -20,7 +20,7 @@
     - Port 53 - Domain Name System
 - SMTP
     - Port 25 - for communicating in the clear
-    - Port 587 - for encrypted comminication
+    - Port 587 - for encrypted communication
 - HTTP
     - Port 80 -  used by the hypertext transfer protocol, which sends information between the client and the server over a nonencrypted communications channel.
 - HTTPS
