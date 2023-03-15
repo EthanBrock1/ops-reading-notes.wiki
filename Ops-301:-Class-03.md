@@ -17,11 +17,11 @@
 ## **What Is Network Segmentation and Why It Matters?**
 
 1. In your own words, describe network segmentation.
-    - Network segmentation is splitting up your network by useing devices such as bridges, switches, and routers. Doing so provides better securtiy and performance but requires more to setup initialy.
+    - Network segmentation is splitting up your network by using devices such as bridges, switches, and routers. Doing so provides better security and performance but requires more to setup initially.
 2. Network segmentation isn’t important as long as the network is using a well configured firewall. Do you agree? Why or why not?
     - No, because even with a firewall if something were to slip past, it is better to have your network segmented, so that the attacker doesn't now have access to the entire network.
 3. What is a screened subnet?
-    - sepereates what the public can access from your LAN and internal data stays protected.
+    - separates what the public can access from your LAN and internal data stays protected.
 4. Cameras, ID card scanners, locked doors and biometrics are just a few examples of what type of security?
     - Traditional Physical security
 
