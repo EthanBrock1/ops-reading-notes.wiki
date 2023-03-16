@@ -2,7 +2,7 @@
 
 # **VirtualBox Network Settings Guide**
 
-This article is relevant because it explains the netowrk settings in VirtualBox in more detail.
+This article is relevant because it explains the network settings in VirtualBox in more detail.
 
 1. Which network mode in VirtualBox can be used to emulate unplugging the Ethernet cable from the network?
     - Not Attached
