@@ -9,7 +9,7 @@
     - Media Streaming
 2. How does NGINX handle tasks that could slow down the web server?
     - NGINX acts as an intermediary to handle tasks such as negotiating SSL/TLS or compressing and caching content to improve performance.
-3. Describe, as if to a non-technical friend how to actually pronounce “NGINX”, and why an org might chooose to use it.
+3. Describe, as if to a non-technical friend how to actually pronounce “NGINX”, and why an org might choose to use it.
     - Pronounced "engine x"
     - It is a tool that does multiple jobs which minimizes the amount of tooling and configuration the org needs to maintain.
     - Offers plenty of documentation and an array of eBooks, webinars, and videos to get started.
