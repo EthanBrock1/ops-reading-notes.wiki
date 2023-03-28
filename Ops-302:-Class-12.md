@@ -3,10 +3,10 @@
 ## **What is a Windows Domain and How Does It Affect My PC?**
 
 1. Explain the role of a Domain Controller?
-    - to controlle the settings for computers on the domain.
+    - to controle the settings for computers on the domain.
     - one or more servers - known as domain controllers - have control over the domain and the computers on it.
 2. What is the benefit of being able to login with the same username and password on any computer joined to the domain? What are the security risks?
-    - one benifit is that if one computer stops working you can log on and continue working on another computer in the domian.
+    - one benefit is that if one computer stops working you can log on and continue working on another computer in the domain.
     - if someone could get one persons login info they could access the system from any other computer in the domain. 
     - Interference with directory replication
 3. Describe how group policies are used in domains?
