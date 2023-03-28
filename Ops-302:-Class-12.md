@@ -18,3 +18,5 @@
     - redirect a certain folder to use one on the server instead
     - prevent the user from changing sounds
     - map a printer to new computers automatically
+
+    ### Things I want to know more about.
